@@ -1,0 +1,78 @@
+- !<AssetImportMetadata/1c527e60-5110-4ca0-8f84-f7b867ce5444>
+  ImportedAssetIds:
+    TypeScriptAsset: !<reference> c02ed44d-8bf9-4dee-b9d7-6c7226a35284
+  ImporterName: TypeScriptAssetImporter
+  PrimaryAsset: !<reference> c02ed44d-8bf9-4dee-b9d7-6c7226a35284
+  PackageType: NotAPackage
+  PackagePolicy: CannotBeUnpacked
+  ExtraData:
+    {}
+  AssetDataMap:
+    TypeScriptAsset: !<own> 7e6fa5ea-8670-48ab-80ca-9bc0b486f77d
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<TypeScriptAssetData/7e6fa5ea-8670-48ab-80ca-9bc0b486f77d>
+  SvgIcon: ""
+  Description: ""
+  InternalVersion: 0
+  VersionMajor: 0
+  VersionMinor: 0
+  VersionPatch: 0
+  ComponentUid: e9121daa-87d4-404d-b7f9-84824380c264
+  ExportUid: 00000000-0000-0000-0000-000000000000
+  CurrentVisibility: Editable
+  MaxVisibility: Editable
+  ScriptInputsHidden:
+    bestTimeText: false
+    cardBackground: false
+    categoryIcon: false
+    descriptionText: false
+    distanceText: false
+    durationText: false
+    mapPinPrefab: false
+    mapRenderParent: false
+    monumentIcon: false
+    museumIcon: false
+    parkIcon: false
+    ratingText: false
+    titleText: false
+    userPinVisual: false
+  ScriptTypesHidden:
+    {}
+  DeclarationFile: !<reference> 00000000-0000-0000-0000-000000000000
+  DefaultScriptInputs:
+    - titleText: !<reference.Component> 00000000-0000-0000-0000-000000000000
+      descriptionText: !<reference.Component> 00000000-0000-0000-0000-000000000000
+      ratingText: !<reference.Component> 00000000-0000-0000-0000-000000000000
+      durationText: !<reference.Component> 00000000-0000-0000-0000-000000000000
+      bestTimeText: !<reference.Component> 00000000-0000-0000-0000-000000000000
+      categoryIcon: !<reference.Image> 00000000-0000-0000-0000-000000000000
+      cardBackground: !<reference.Image> 00000000-0000-0000-0000-000000000000
+      distanceText: !<reference.Component> 00000000-0000-0000-0000-000000000000
+      userPinVisual: !<reference.ObjectPrefab> 00000000-0000-0000-0000-000000000000
+      mapPinPrefab: !<reference.ObjectPrefab> 00000000-0000-0000-0000-000000000000
+      mapRenderParent: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      museumIcon: !<reference.Texture> 00000000-0000-0000-0000-000000000000
+      parkIcon: !<reference.Texture> 00000000-0000-0000-0000-000000000000
+      monumentIcon: !<reference.Texture> 00000000-0000-0000-0000-000000000000
+  ScriptTypes:
+    -
+      {}
+  InputLines:
+    - // @input Component.Component titleText
+    - // @input Component.Component descriptionText
+    - // @input Component.Component ratingText
+    - // @input Component.Component durationText
+    - // @input Component.Component bestTimeText
+    - // @input Component.Image categoryIcon
+    - // @input Component.Image cardBackground
+    - // @input Component.Component distanceText
+    - // @input Asset.ObjectPrefab userPinVisual
+    - // @input Asset.ObjectPrefab mapPinPrefab
+    - // @input SceneObject mapRenderParent
+    - // @input Asset.Texture museumIcon
+    - // @input Asset.Texture parkIcon
+    - // @input Asset.Texture monumentIcon
